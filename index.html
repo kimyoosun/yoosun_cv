@@ -77,9 +77,7 @@
     <a href="#education">Education</a>
     <a href="#research">Research</a>
     <a href="#publications">Publications</a>
-    <a href="#skills">Skills</a>
     <a href="#awards">Awards</a>
-    <a href="#teaching">Teaching &amp; Leadership</a>
   </nav>
 
   <main>
@@ -152,7 +150,15 @@
               </div>
             </div>
 
-
+            <div class="gallery-item"
+              onclick="trackResearchThumbnailClick('Passive NLOS Imaging with Occluder', 'page/00_research/02_NLOS/nlos.png'); openLightbox('page/00_research/02_NLOS/nlos.png', false)">
+              <p class="gallery-caption">Developed occluder-based passive non-line-of-sight imaging using supervised
+                learning with a ray-optics forward model.</p>
+              <div class="media-container">
+                <img src="page/00_research/02_NLOS/nlos.png" alt="Passive non-line-of-sight imaging research">
+                <div class="click-overlay"><span class="zoom-icon">🔍</span></div>
+              </div>
+            </div>
           </div>
         </article>
         <article class="research-item">
@@ -167,17 +173,7 @@
               Image Prior</li>
             <li>Built a digital off-axis holography setup for phase imaging of red blood cells</li>
           </ul>
-          <div class="research-gallery">
-            <div class="gallery-item"
-              onclick="trackResearchThumbnailClick('Passive NLOS Imaging with Occluder', 'page/00_research/02_NLOS/nlos.png'); openLightbox('page/00_research/02_NLOS/nlos.png', false)">
-              <p class="gallery-caption">Developed occluder-based passive non-line-of-sight imaging using supervised
-                learning with a ray-optics forward model.</p>
-              <div class="media-container">
-                <img src="page/00_research/02_NLOS/nlos.png" alt="Passive non-line-of-sight imaging research">
-                <div class="click-overlay"><span class="zoom-icon">🔍</span></div>
-              </div>
-            </div>
-          </div>
+
         </article>
       </div>
     </section>
@@ -238,15 +234,6 @@
       </div>
     </section>
 
-    <section class="section" id="skills">
-      <div class="section__header"><h2>Skills</h2></div>
-      <div class="skills-grid">
-        <article class="skill-item"><h3>Computational Methods</h3><p>Inverse problems and phase retrieval, physics-based forward modeling, diffusion and flow-matching generative priors, wave-optics simulation</p></article>
-        <article class="skill-item"><h3>Programming &amp; Tools</h3><p>Python (PyTorch, NumPy), MATLAB, LabVIEW</p></article>
-        <article class="skill-item"><h3>Experimental Optics</h3><p>Optical system design and alignment, interferometry and digital holography, nonlinear optics (SHG) and laser cavity construction, SLMs, CMOS/CCD cameras</p></article>
-      </div>
-    </section>
-
     <section class="section" id="awards">
       <div class="section__header">
         <h2>Honors & Awards</h2>
@@ -279,22 +266,6 @@
           </div>
         </li>
       </ul>
-    </section>
-    <section class="section" id="teaching">
-      <div class="section__header"><h2>Teaching &amp; Leadership</h2></div>
-      <div class="teaching-list">
-        <article class="teaching-item"><h3>Teaching Assistant</h3><ul class="research-details">
-          <li>Principles of Biomedical Optics (Spring 2025): Designed bright- and dark-field microscopy experiments for laboratory instruction.</li>
-          <li>Instrumental Bioengineering (Fall 2024): Designed and built a Mach–Zehnder interferometer setup for digital off-axis holography experiments.</li>
-          <li>Computational Biomedical Optics (Fall 2024): Taught phase retrieval using the Gerchberg–Saxton algorithm and wave propagation using the angular spectrum method.</li>
-        </ul></article>
-        <article class="teaching-item"><h3>Leadership &amp; Activities</h3><ul class="research-details">
-          <li>Tutor, KAIST Cyber Gifted Education (Feb 2022 – Nov 2022).</li>
-          <li>Team Leader, Loonshot Startup Challenge (KAIST), Sep 2022: Selected for the program and received support to develop a prototype visualizing relationships based on interaction frequency.</li>
-          <li>Member, KAIST Department of Physics Undergraduate Student Council (Mar 2021 – Dec 2021).</li>
-          <li>Member, KAIST Festival Preparation Committee (Mar 2020 – Dec 2021).</li>
-        </ul></article>
-      </div>
     </section>
   </main>
 
