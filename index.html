@@ -54,8 +54,7 @@
     <div class="hero__content">
       <h1>Yoosun Kim</h1>
       <p class="subtitle">
-        Interested in imaging through scattering media and developing computational reconstruction methods that
-        integrate optics, physics-based modeling, and deep learning.
+        Computational optical imaging, physics-informed machine learning, inverse problems, and generative priors.
       </p>
       <div class="hero__actions">
         <a class="icon-btn icon-btn--ghost" href="mailto:glorysun@kaist.ac.kr" aria-label="Send Email">
@@ -78,7 +77,9 @@
     <a href="#education">Education</a>
     <a href="#research">Research</a>
     <a href="#publications">Publications</a>
+    <a href="#skills">Skills</a>
     <a href="#awards">Awards</a>
+    <a href="#teaching">Teaching &amp; Leadership</a>
   </nav>
 
   <main>
@@ -89,20 +90,18 @@
       <div class="education-container">
         <ul class="education-list">
           <li>
-            <p class="edu-term">2024.08 - Present</p>
+            <p class="edu-term">2024.09 - Expected 2027.08</p>
             <div>
-              <p class="edu-title">KAIST, MS in Bio & Brain Engineering</p>
-              <p class="edu-desc">Daejeon, Republic of Korea</p>
+              <p class="edu-title">KAIST, M.S. in Bio &amp; Brain Engineering</p>
+              <p class="edu-desc">Daejeon, Republic of Korea · On leave for mandatory military service until January 2027</p>
             </div>
           </li>
           <li>
             <p class="edu-term">2020.02 - 2024.08</p>
             <div>
-              <p class="edu-title">KAIST, BS in Physics and Bio & Brain Engineering</p>
+              <p class="edu-title">KAIST, B.S. in Physics (Double Major in Bio &amp; Brain Engineering)</p>
               <p class="edu-desc">Daejeon, Republic of Korea</p>
-              <!-- <p class="edu-detail">Relevant Coursework: Optics, Laser Optics, Advanced Wave Optics, In Vivo Imaging
-                System, Computational Physics, Computer Vision. -->
-              </p>
+              <p class="edu-desc">GPA: 3.70/4.30 · Relevant coursework: Optics, Laser Optics, Advanced Wave Optics, In Vivo Imaging System, Computational Physics, Computer Vision</p>
             </div>
           </li>
         </ul>
@@ -117,13 +116,11 @@
         <article class="research-item">
           <div class="research-header">
             <h3>Institute of Innovation for Future Army, Republic of Korea Army</h3>
-            <span class="research-term">2025.07 - Present</span>
+            <span class="research-term">2025.07 - 2027.01</span>
           </div>
-          <p class="research-note">Active duty military service.</p>
+          <p class="research-note">Research Soldier (Mandatory Military Service)</p>
           <ul class="research-details">
-            <li>Contributed to protein language model pipelines for predicting viral mutation likelihood</li>
-            <li>Contributed to statistical analysis of temporal scan data from cylindrical pipe interiors to identify
-              degradation trends</li>
+            <li>Analyzed temporal scan data from cylindrical pipe interiors to identify degradation trends.</li>
           </ul>
         </article>
         <article class="research-item">
@@ -131,12 +128,15 @@
             <h3>M.S. Student @ Optical Imaging Lab (PI: Prof. Mooseok Jang)</h3>
             <span class="research-term">2024.09 - Present</span>
           </div>
-          <p class="research-note">Currently on leave for active duty military service.</p>
+          <p class="research-note">On leave for mandatory military service.</p>
+          <ul class="research-details">
+            <li>Developed FlowPhase, combining flow-matching generative priors with reflective data updates to solve intensity-only inverse problems (submitted to CVPR 2027).</li>
+            <li>Optimized SLM modulation patterns as trainable parameters for optical-field-based MNIST classification.</li>
+          </ul>
           <div class="research-gallery">
             <div class="gallery-item"
               onclick="trackResearchThumbnailClick('VDPS / Dynamic Scattering Layers', 'page/00_research/00_TPAMI/jang1-3598457-large (1).gif'); openLightbox('page/00_research/00_TPAMI/jang1-3598457-large (1).gif', false)">
-              <p class="gallery-caption">Derived optical forward models for dynamic scattering media considering
-                spatial coherence and optical memory effects (IEEE TPAMI).</p>
+              <p class="gallery-caption">Derived a physics-based convolutional forward model for temporally averaged measurements through dynamic scattering media, supporting diffusion-based video reconstruction (IEEE TPAMI).</p>
               <div class="media-container">
                 <img src="page/00_research/00_TPAMI/jang1-3598457-large (1).gif" alt="TPAMI Research">
                 <div class="click-overlay"><span class="zoom-icon">🔍</span></div>
@@ -145,39 +145,39 @@
 
             <div class="gallery-item"
               onclick="trackResearchThumbnailClick('Single-shot Imaging of Phase Objects', 'page/00_research/01_Optica/optica.png'); openLightbox('page/00_research/01_Optica/optica.png', false)">
-              <p class="gallery-caption">Enabled spatial coherence through dynamic scattering media using focused
-                illumination, and developed a physics-guided joint optimization framework for phase reconstruction with
-                neural networks.</p>
+              <p class="gallery-caption">Developed a single-shot phase imaging method for objects enclosed between two dynamic scattering layers using focused illumination and physics-guided joint estimation of object phase, propagation distance, and a blur kernel (Optica).</p>
               <div class="media-container">
                 <img src="page/00_research/01_Optica/optica.png" alt="Optica Research">
                 <div class="click-overlay"><span class="zoom-icon">🔍</span></div>
               </div>
             </div>
 
-            <div class="gallery-item"
-              onclick="trackResearchThumbnailClick('Passive NLOS Imaging with Occluder', 'page/00_research/02_NLOS/nlos.png'); openLightbox('page/00_research/02_NLOS/nlos.png', false)">
-              <p class="gallery-caption">Developed occluder-based passive non-line-of-sight imaging using supervised
-                learning with a ray-optics forward model.</p>
-              <div class="media-container">
-                <img src="page/00_research/02_NLOS/nlos.png" alt="SLM Optimization Research">
-                <div class="click-overlay"><span class="zoom-icon">🔍</span></div>
-              </div>
-            </div>
+
           </div>
         </article>
         <article class="research-item">
           <div class="research-header">
             <h3>Undergraduate Researcher @ Optical Imaging Lab</h3>
-            <span class="research-term">2022.01 - 2024.08</span>
+            <span class="research-term">2021.12 - 2024.08</span>
           </div>
           <ul class="research-details">
             <li>Applied Bayesian optimization for hyperparameter selection in Wirtinger-based holographic reconstruction
             </li>
-            <li>Correlation imaging through scattering layers and around corners via speckle patterns</li>
             <li>Implemented and evaluated phase retrieval methods including GS, HIO, Wirtinger Holography, and Deep
               Image Prior</li>
             <li>Built a digital off-axis holography setup for phase imaging of red blood cells</li>
           </ul>
+          <div class="research-gallery">
+            <div class="gallery-item"
+              onclick="trackResearchThumbnailClick('Passive NLOS Imaging with Occluder', 'page/00_research/02_NLOS/nlos.png'); openLightbox('page/00_research/02_NLOS/nlos.png', false)">
+              <p class="gallery-caption">Developed occluder-based passive non-line-of-sight imaging using supervised
+                learning with a ray-optics forward model.</p>
+              <div class="media-container">
+                <img src="page/00_research/02_NLOS/nlos.png" alt="Passive non-line-of-sight imaging research">
+                <div class="click-overlay"><span class="zoom-icon">🔍</span></div>
+              </div>
+            </div>
+          </div>
         </article>
       </div>
     </section>
@@ -186,7 +186,16 @@
       <div class="section__header">
         <h2>Publications</h2>
       </div>
+      <p class="research-note">* Equal contribution</p>
       <div class="publication-list">
+        <article class="pub-item">
+          <span class="pub-tag">Submitted</span>
+          <div class="pub-info">
+            <p class="pub-title">FlowPhase: Flow Sampling with Reflective Data Updates for Intensity-Only Inverse Problems</p>
+            <p class="pub-authors"><strong>Y. Kim</strong>, M. Jang</p>
+            <p class="pub-venue">Submitted to CVPR 2027 (2026)</p>
+          </div>
+        </article>
         <article class="pub-item">
           <span class="pub-tag">Journal</span>
           <div class="pub-info">
@@ -196,7 +205,7 @@
                 Single-shot Imaging of Phase Objects Fully Enclosed by Dynamic Scattering Layers
               </a>
             </p>
-            <p class="pub-authors"><strong>Y. Kim*</strong>, G. Song*, M. Jang, H. G. Kim, C. S. Lee</p>
+            <p class="pub-authors"><strong>Y. Kim*</strong>, G. Song*, C. S. Lee, H. G. Kim, M. Jang</p>
             <p class="pub-venue"><strong>Optica</strong> Vol. 13, <a href="https://opg.optica.org/optica/issue.cfm?volume=13&issue=7" target="_blank" rel="noreferrer">Issue 7</a>, pp. 1245-1253 (2026) &bull; <a href="https://doi.org/10.1364/OPTICA.593328" target="_blank" rel="noreferrer">https://doi.org/10.1364/OPTICA.593328</a></p>
           </div>
         </article>
@@ -229,26 +238,14 @@
       </div>
     </section>
 
-    <!-- <section class="section" id="projects">
-      <div class="section__header">
-        <p class="eyebrow">Other Projects</p>
-        <h2>Other Projects</h2>
+    <section class="section" id="skills">
+      <div class="section__header"><h2>Skills</h2></div>
+      <div class="skills-grid">
+        <article class="skill-item"><h3>Computational Methods</h3><p>Inverse problems and phase retrieval, physics-based forward modeling, diffusion and flow-matching generative priors, wave-optics simulation</p></article>
+        <article class="skill-item"><h3>Programming &amp; Tools</h3><p>Python (PyTorch, NumPy), MATLAB, LabVIEW</p></article>
+        <article class="skill-item"><h3>Experimental Optics</h3><p>Optical system design and alignment, interferometry and digital holography, nonlinear optics (SHG) and laser cavity construction, SLMs, CMOS/CCD cameras</p></article>
       </div>
-      <div class="projects-grid">
-        <article class="project-card">
-          <h3>Biomedical Signal & AI</h3>
-          <p>Analyzed EMG, ECG, EEG signals (LabVIEW) and estimated viral mutation risk using protein language models.
-            Designed band-pass filter circuits for PCG signal processing and reconstructed MRI/CT images using 2D
-            Fourier-domain filtering.
-          </p>
-        </article>
-        <article class="project-card">
-          <h3>Computational Imaging</h3>
-          <p>Implemented phase retrieval algorithms using pre-trained flow matching models, built an SHG setup based on
-            an Nd:YAG laser, and characterized a laser cavity.</p>
-        </article>
-      </div>
-    </section> -->
+    </section>
 
     <section class="section" id="awards">
       <div class="section__header">
@@ -259,7 +256,7 @@
           <span class="award-date">2024.08</span>
           <div class="award-content">
             <strong>Best Poster Award</strong>
-            <p>4th Quantitative Phase Imaging Symposium (Selected for Top 5 oral presentations among 30 posters)</p>
+            <p>4th Quantitative Phase Imaging Symposium (KAIST): “Imaging phase objects between two dynamic scattering media with an untrained neural network” (selected for a top-five oral presentation among 30 posters)</p>
           </div>
         </li>
         <li>
@@ -272,14 +269,7 @@
           <span class="award-date">2023.11</span>
           <div class="award-content">
             <strong>Young Investigator Award</strong>
-            <p>SPIE Advanced Biophotonics Conference (Selected as a Top 10 oral presentation)</p>
-          </div>
-        </li>
-        <li>
-          <span class="award-date">2022.09</span>
-          <div class="award-content">
-            <strong>Loonshot Startup Challenge</strong>
-            <p>KAIST (Team Leader, data-driven relationship visualization platform)</p>
+            <p>SPIE Advanced Biophotonics Conference: “Reliable reconstruction of passive non-line-of-sight imaging with occluder by deep learning” (selected among the top 10 oral presentations)</p>
           </div>
         </li>
         <li>
@@ -289,6 +279,22 @@
           </div>
         </li>
       </ul>
+    </section>
+    <section class="section" id="teaching">
+      <div class="section__header"><h2>Teaching &amp; Leadership</h2></div>
+      <div class="teaching-list">
+        <article class="teaching-item"><h3>Teaching Assistant</h3><ul class="research-details">
+          <li>Principles of Biomedical Optics (Spring 2025): Designed bright- and dark-field microscopy experiments for laboratory instruction.</li>
+          <li>Instrumental Bioengineering (Fall 2024): Designed and built a Mach–Zehnder interferometer setup for digital off-axis holography experiments.</li>
+          <li>Computational Biomedical Optics (Fall 2024): Taught phase retrieval using the Gerchberg–Saxton algorithm and wave propagation using the angular spectrum method.</li>
+        </ul></article>
+        <article class="teaching-item"><h3>Leadership &amp; Activities</h3><ul class="research-details">
+          <li>Tutor, KAIST Cyber Gifted Education (Feb 2022 – Nov 2022).</li>
+          <li>Team Leader, Loonshot Startup Challenge (KAIST), Sep 2022: Selected for the program and received support to develop a prototype visualizing relationships based on interaction frequency.</li>
+          <li>Member, KAIST Department of Physics Undergraduate Student Council (Mar 2021 – Dec 2021).</li>
+          <li>Member, KAIST Festival Preparation Committee (Mar 2020 – Dec 2021).</li>
+        </ul></article>
+      </div>
     </section>
   </main>
 
